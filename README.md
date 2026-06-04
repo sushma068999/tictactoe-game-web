@@ -12,4 +12,4 @@ A simple game built using HTML, CSS and JavaScript.
 - CSS
 - JavaScript
 
-![Tic Tac Toe Screenshot](screenshot.png)
+![Tic Tac Toe Screenshot](screenshot.PNG)
