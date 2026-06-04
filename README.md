@@ -1,5 +1,5 @@
 # Tic Tac Toe game: 
-A simple game built using HTML, CSS and JavaScript.
+A simple Tic-Tac-Toe game built using HTML, CSS and JavaScript.
 
 ## Features:
 - Two-player gameplay
