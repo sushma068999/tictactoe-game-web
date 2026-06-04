@@ -1,0 +1,55 @@
+body {
+    /*background-color: darkslateblue;*/
+    background: url("./bg.jpg") no-repeat center center fixed; /*center center > horixontally & vertically fixed*/
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;     /*for text/foreground color*/
+    text-align: center;
+}
+
+hr {
+    width: 600px;
+    height: 2px;
+    background-color: white;
+    border: 0;
+}
+
+#game-board {     /*# > any id refer*/
+    width: 500px;
+    height: 500px;
+    margin: 0 auto;     /*0 > top & bottom margin, i.e, no space above and below. auto > horizontally-centered, i.e, from left to right*/
+    background-color: #ff8288;
+    color: #ffcf88;     /*text color*/
+    border: 6px solid #d84b9b;     /*should be same throughout*/
+    border-radius: 10px;
+
+    display: grid;     /*turned div into grid layout system, gives rows & columns*/
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);     /*grid-temp: ROWS-repeat(3 rows, for 1 fraction space/equal place) / COLUMNS-repeat(3 columns, for 1 fraction space/equal place */
+}
+
+.game-cell {     /*'.' > class name refer*/
+    border: 6px solid #d84b9b;
+    border-radius: 2px;
+    font-size: 100px;
+
+    display: flex;     /*turns each game cell into flex container > organised one after another*/
+    justify-content: center;     /*horizontally-centered text*/
+    align-items: center;     /*vertically-centered text*/
+}
+
+.winning-game-cell {     /*for the winning 3 cells, inverted the colors*/
+    background-color: #ffbabd;
+    color: #ff8288;
+    border: 6px solid #d84b9b;
+    border-radius: 2px;
+}
+
+#game-restart-button {
+    height: 50px;
+    width: 150px;
+    border: solid #d84b9b;
+    border-radius: 30px;
+    background-color: #ff8288;
+    color: white;
+    /*margin-top: 20px;     /*(not using cuz we used br tag to give space between game board & button) */
+}

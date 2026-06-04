@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="tictactoe.css">     <!--in head tag cuz css needs to start before page shows, gets styled while loading, prevents plain page flash at first-->
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+    <hr>
+    <br>
+    <div id="game-board">     <!--id can be used to style in css-->
+        <div data-cell-index="0" class="game-cell"></div>     <!--for each cell or box in game board, so js knows which box was clicked. class= div name-->
+        <div data-cell-index="1" class="game-cell"></div>
+        <div data-cell-index="2" class="game-cell"></div>
+        <div data-cell-index="3" class="game-cell"></div>
+        <div data-cell-index="4" class="game-cell"></div>
+        <div data-cell-index="5" class="game-cell"></div>
+        <div data-cell-index="6" class="game-cell"></div>
+        <div data-cell-index="7" class="game-cell"></div>
+        <div data-cell-index="8" class="game-cell"></div>
+    </div>
+    <br>
+    <button id="game-restart-button"> Restart Game </button>
+    <script src="tictactoe.js"></script>     <!--in body tag & end cuz it runs after elements exist-->
+</body>
+</html>
